@@ -1,0 +1,144 @@
+  <!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chatpata Samosa & Chai</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap');
+
+    body {
+      margin: 0;
+      padding: 0;
+      background: radial-gradient(circle at top, #111 0%, #000 100%);
+      color: #FFD700;
+      font-family: "Poppins", sans-serif;
+      text-align: center;
+      overflow-x: hidden;
+    }
+
+    h1 {
+      font-size: 2.5em;
+      margin-top: 30px;
+      letter-spacing: 1.5px;
+      text-shadow: 0 0 10px #FFD700, 0 0 20px #FFA500;
+      animation: glow 2s ease-in-out infinite alternate;
+    }
+
+    @keyframes glow {
+      from { text-shadow: 0 0 5px #FFD700; }
+      to { text-shadow: 0 0 20px #FFA500; }
+    }
+
+    .tagline-top {
+      margin-top: 8px;
+      font-size: 1em;
+      font-style: italic;
+      color: #ffcc66;
+    }
+
+    .menu {
+      margin: 40px auto;
+      width: 85%;
+      max-width: 420px;
+      background: rgba(255, 215, 0, 0.07);
+      border: 1px solid #FFD700;
+      border-radius: 20px;
+      padding: 25px;
+      box-shadow: 0 0 25px rgba(255, 215, 0, 0.3);
+      backdrop-filter: blur(3px);
+      transition: 0.4s;
+    }
+
+    .menu:hover {
+      transform: scale(1.03);
+      box-shadow: 0 0 40px rgba(255, 215, 0, 0.5);
+    }
+
+    .item {
+      display: flex;
+      justify-content: space-between;
+      margin: 12px 0;
+      font-size: 1.1em;
+      border-bottom: 1px solid #FFD70033;
+      padding-bottom: 6px;
+    }
+
+    .item span:first-child::before {
+      margin-right: 6px;
+    }
+
+    .game {
+      margin-top: 45px;
+      padding: 25px;
+      background: rgba(255, 215, 0, 0.07);
+      border-radius: 20px;
+      width: 85%;
+      max-width: 420px;
+      border: 1px solid #FFD700;
+      box-shadow: 0 0 20px rgba(255, 215, 0, 0.3);
+      margin-left: auto;
+      margin-right: auto;
+      transition: 0.4s;
+    }
+
+    .game:hover {
+      transform: scale(1.03);
+      box-shadow: 0 0 35px rgba(255, 215, 0, 0.5);
+    }
+
+    .game h2 {
+      margin: 0;
+      font-size: 1.6em;
+      text-shadow: 0 0 8px #FFD700;
+      animation: blink 1.5s infinite alternate;
+    }
+
+    @keyframes blink {
+      from { color: #FFD700; }
+      to { color: #FFA500; }
+    }
+
+    .tagline {
+      margin-top: 10px;
+      font-style: italic;
+      font-size: 1em;
+      color: #ffcc66;
+    }
+
+    footer {
+      margin-top: 50px;
+      padding: 15px;
+      font-size: 0.9em;
+      color: #bdbdbd;
+      animation: footerGlow 3s ease-in-out infinite alternate;
+    }
+
+    @keyframes footerGlow {
+      from { text-shadow: 0 0 8px #FFD700; }
+      to { text-shadow: 0 0 15px #FFA500; }
+    }
+  </style>
+</head>
+<body>
+  <h1>☕ Chatpata Samosa & Chai 🍴</h1>
+  <div class="tagline-top">Chatpata Taste, Desi Vibes ❤️</div>
+
+  <div class="menu">
+    <div class="item"><span>☕ Tea</span><span>₹10</span></div>
+    <div class="item"><span>🍵 Coffee</span><span>₹15</span></div>
+    <div class="item"><span>🥟 Samosa (1 piece)</span><span>₹12</span></div>
+    <div class="item"><span>🍲 Samosa Chaat</span><span>₹25</span></div>
+    <div class="item"><span>🌰 Dahi Batasha (5 pieces)</span><span>₹15</span></div>
+  </div>
+
+  <div class="game">
+    <h2>🎮 Wire Loop Challenge ⚡</h2>
+    <p class="tagline">Apni steady hand se jeeto mazedaar prize!</p>
+  </div>
+
+  <footer>
+    © 2025 Chatpata Samosa & Chai | 💛 Taste that wins hearts 💛
+  </footer>
+</body>
+</html>
